@@ -23,6 +23,7 @@ class GeoCalcBasic3: UIViewController, UITextFieldDelegate {
         calcFieldDeg.text = "00"
         calcFieldMin.text = "00"
         calcFieldSec.text = "00"
+        calcAnswer.text = "Ответ: 0 C"
     }
     
     @IBAction func calcFieldsAction(_ sender: Any) {
@@ -48,19 +49,14 @@ class GeoCalcBasic3: UIViewController, UITextFieldDelegate {
     }
     
     public func ItsTimeToCalc(){
-        calcAnswer.text = "Ответ: \(String(describing: calcFieldDeg.text))"
+        let RumbaCalc = GeoCalc.RumbaCalc(Double(calcFieldDeg.text!)!, Double(calcFieldMin.text!)!,Double(calcFieldSec.text!)!)
+        calcAnswer.text = "Ответ: \(RumbaCalc.RumbaDeg) \(RumbaCalc.RumbaDir)"
     }
     
     override func viewDidLoad() {
         super.viewDidLoad()
-        addTapGestureToHideKeyboard()
         ItsTimeToCalc()
         // Do any additional setup after loading the view, typically from a nib.
-    }
-    
-    func addTapGestureToHideKeyboard() {
-        let tapGesture = UITapGestureRecognizer(target: view, action: #selector(view.endEditing))
-        view.addGestureRecognizer(tapGesture)
     }
     
     func textField(_ textField: UITextField, shouldChangeCharactersIn range: NSRange, replacementString string: String) -> Bool {

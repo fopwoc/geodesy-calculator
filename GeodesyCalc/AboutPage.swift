@@ -17,17 +17,11 @@ class AboutPage: UIViewController {
     
     override func viewDidLoad() {
         super.viewDidLoad()
-        addTapGestureToHideKeyboard()
         
         calcVersion.text = "Version: \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString")  as! String)"
         calcBuild.text = "Build: \(Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as! String)"
         
         // Do any additional setup after loading the view, typically from a nib.
-    }
-    
-    func addTapGestureToHideKeyboard() {
-        let tapGesture = UITapGestureRecognizer(target: view, action: #selector(view.endEditing))
-        view.addGestureRecognizer(tapGesture)
     }
 
     override func didReceiveMemoryWarning() {

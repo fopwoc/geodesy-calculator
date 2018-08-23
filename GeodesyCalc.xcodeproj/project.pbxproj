@@ -7,7 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		46205721212C9613009539E2 /* GeoCalcBasic4.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46205720212C9613009539E2 /* GeoCalcBasic4.swift */; };
 		462182462128DECB0043F399 /* GeoCalcMathFunctions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 462182452128DECB0043F399 /* GeoCalcMathFunctions.swift */; };
+		46260E64212EEDB400281E02 /* KeyboardHideManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46260E63212EEDB400281E02 /* KeyboardHideManager.swift */; };
 		462BE78C212A134300EB45AF /* GeoCalcBasic3.swift in Sources */ = {isa = PBXBuildFile; fileRef = 462BE78B212A134300EB45AF /* GeoCalcBasic3.swift */; };
 		463FFB0F210C94BC0047F267 /* GeoCalcBasic2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 463FFB0E210C94BC0047F267 /* GeoCalcBasic2.swift */; };
 		463FFB11210C995C0047F267 /* GeoCalcStraight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 463FFB10210C995B0047F267 /* GeoCalcStraight.swift */; };
@@ -40,7 +42,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		46205720212C9613009539E2 /* GeoCalcBasic4.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeoCalcBasic4.swift; sourceTree = "<group>"; };
 		462182452128DECB0043F399 /* GeoCalcMathFunctions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeoCalcMathFunctions.swift; sourceTree = "<group>"; };
+		46260E63212EEDB400281E02 /* KeyboardHideManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardHideManager.swift; sourceTree = "<group>"; };
 		462BE78B212A134300EB45AF /* GeoCalcBasic3.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeoCalcBasic3.swift; sourceTree = "<group>"; };
 		4631A41621284020007DC0F4 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Main.strings; sourceTree = "<group>"; };
 		463FFB0E210C94BC0047F267 /* GeoCalcBasic2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeoCalcBasic2.swift; sourceTree = "<group>"; };
@@ -115,11 +119,13 @@
 				466C3F23210B2B6A006A77D1 /* GeoCalcBasic1.swift */,
 				463FFB0E210C94BC0047F267 /* GeoCalcBasic2.swift */,
 				462BE78B212A134300EB45AF /* GeoCalcBasic3.swift */,
+				46205720212C9613009539E2 /* GeoCalcBasic4.swift */,
 				463FFB10210C995B0047F267 /* GeoCalcStraight.swift */,
 				463FFB12210C995E0047F267 /* GeoCalcReverse.swift */,
 				463FFB14210C995F0047F267 /* AboutPage.swift */,
 				466C3F25210B2B6A006A77D1 /* Main.storyboard */,
 				466C3F53210B6E4E006A77D1 /* Assets.xcassets */,
+				46260E63212EEDB400281E02 /* KeyboardHideManager.swift */,
 				466C3F2A210B2B6A006A77D1 /* LaunchScreen.storyboard */,
 				466C3F2D210B2B6A006A77D1 /* Info.plist */,
 			);
@@ -285,7 +291,9 @@
 				462182462128DECB0043F399 /* GeoCalcMathFunctions.swift in Sources */,
 				462BE78C212A134300EB45AF /* GeoCalcBasic3.swift in Sources */,
 				463FFB0F210C94BC0047F267 /* GeoCalcBasic2.swift in Sources */,
+				46205721212C9613009539E2 /* GeoCalcBasic4.swift in Sources */,
 				466C3F22210B2B6A006A77D1 /* AppDelegate.swift in Sources */,
+				46260E64212EEDB400281E02 /* KeyboardHideManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -462,7 +470,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = P3RKM69GK3;
 				INFOPLIST_FILE = GeodesyCalc/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -481,7 +489,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = P3RKM69GK3;
 				INFOPLIST_FILE = GeodesyCalc/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

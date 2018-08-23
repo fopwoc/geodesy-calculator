@@ -24,14 +24,8 @@ class GeoCalcBasic2: UIViewController, UITextFieldDelegate {
     }
     override func viewDidLoad() {
         super.viewDidLoad()
-        addTapGestureToHideKeyboard()
         ItsTimeToCalc()
         // Do any additional setup after loading the view, typically from a nib.
-    }
-    
-    func addTapGestureToHideKeyboard() {
-        let tapGesture = UITapGestureRecognizer(target: view, action: #selector(view.endEditing))
-        view.addGestureRecognizer(tapGesture)
     }
     
     func textField(_ textField: UITextField, shouldChangeCharactersIn range: NSRange, replacementString string: String) -> Bool {

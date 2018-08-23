@@ -16,18 +16,15 @@ class GeoCalcStraight: UIViewController, UITextFieldDelegate {
     
     override func viewDidLoad() {
         super.viewDidLoad()
-        addTapGestureToHideKeyboard()
         // Do any additional setup after loading the view, typically from a nib.
     }
     
-    func addTapGestureToHideKeyboard() {
-        let tapGesture = UITapGestureRecognizer(target: view, action: #selector(view.endEditing))
-        view.addGestureRecognizer(tapGesture)
-    }
-    
     func textField(_ textField: UITextField, shouldChangeCharactersIn range: NSRange, replacementString string: String) -> Bool {
-        let allowedCharacters = CharacterSet(charactersIn:"0123456789")
+        let allowedCharacters = CharacterSet(charactersIn:"0123456789.-")
         let characterSet = CharacterSet(charactersIn: string)
+        let dotsCount = textField.text!.components(separatedBy: ".").count - 1
+        if dotsCount > 0 && (string == "." || string == ",") {return false}
+        if string == "," {textField.text! += "."; return false}
         return allowedCharacters.isSuperset(of: characterSet)
     }
     
