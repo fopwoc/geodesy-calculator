@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="14313.13.2" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="T77-g3-MaR">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="14460.31" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="T77-g3-MaR">
     <device id="retina4_0" orientation="portrait">
         <adaptation id="fullscreen"/>
     </device>
     <dependencies>
         <deployment identifier="iOS"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14283.9"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14460.20"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="Stack View standard spacing" minToolsVersion="9.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
@@ -21,62 +22,62 @@
                         <sections>
                             <tableViewSection headerTitle="Градусы тригонометрия" id="WJz-We-hEp">
                                 <cells>
-                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="none" indentationWidth="10" id="fQj-Ot-yAc">
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" id="EU0-B3-djj">
                                         <rect key="frame" x="0.0" y="55.5" width="320" height="44"/>
                                         <autoresizingMask key="autoresizingMask"/>
-                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="fQj-Ot-yAc" id="txF-MF-wYh">
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="EU0-B3-djj" id="qNJ-IS-YA1">
                                             <rect key="frame" x="0.0" y="0.0" width="320" height="43.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
-                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" horizontalHuggingPriority="249" insetsLayoutMarginsFromSafeArea="NO" text="Округление до" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bGL-He-cbG">
-                                                    <rect key="frame" x="16" y="-1" width="237" height="45.5"/>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Округление до" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lgP-Kb-2Cb">
+                                                    <rect key="frame" x="16" y="-1" width="120" height="45.5"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
                                                 </label>
-                                                <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="1-9" textAlignment="center" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="tDh-FD-dFw">
-                                                    <rect key="frame" x="261" y="5.5" width="43" height="32.5"/>
+                                                <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="1-9" textAlignment="center" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="hp9-ob-7un">
+                                                    <rect key="frame" x="261" y="7" width="43" height="29.5"/>
                                                     <nil key="textColor"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="14"/>
-                                                    <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
+                                                    <textInputTraits key="textInputTraits"/>
                                                 </textField>
                                             </subviews>
                                             <constraints>
-                                                <constraint firstItem="tDh-FD-dFw" firstAttribute="leading" secondItem="bGL-He-cbG" secondAttribute="trailing" constant="8" symbolic="YES" id="09M-uF-hyM"/>
-                                                <constraint firstItem="tDh-FD-dFw" firstAttribute="trailing" secondItem="txF-MF-wYh" secondAttribute="trailingMargin" id="17y-7Z-HJD"/>
-                                                <constraint firstAttribute="bottomMargin" secondItem="tDh-FD-dFw" secondAttribute="bottom" constant="-5" id="96f-eM-HwO"/>
-                                                <constraint firstItem="bGL-He-cbG" firstAttribute="leading" secondItem="txF-MF-wYh" secondAttribute="leadingMargin" id="Ejc-GI-M6A"/>
-                                                <constraint firstItem="bGL-He-cbG" firstAttribute="top" secondItem="txF-MF-wYh" secondAttribute="topMargin" constant="-12" id="Wv4-KH-oYh"/>
-                                                <constraint firstItem="bGL-He-cbG" firstAttribute="centerY" secondItem="txF-MF-wYh" secondAttribute="centerY" id="YjN-vD-wVB"/>
-                                                <constraint firstItem="bGL-He-cbG" firstAttribute="centerY" secondItem="tDh-FD-dFw" secondAttribute="centerY" id="rDw-rh-FfF"/>
+                                                <constraint firstItem="lgP-Kb-2Cb" firstAttribute="top" secondItem="qNJ-IS-YA1" secondAttribute="topMargin" constant="-12" id="0QW-NI-HHS"/>
+                                                <constraint firstItem="lgP-Kb-2Cb" firstAttribute="leading" secondItem="qNJ-IS-YA1" secondAttribute="leadingMargin" id="A73-Bc-nCL"/>
+                                                <constraint firstItem="hp9-ob-7un" firstAttribute="centerY" secondItem="qNJ-IS-YA1" secondAttribute="centerY" id="Ewp-Sv-u3s"/>
+                                                <constraint firstItem="hp9-ob-7un" firstAttribute="trailing" secondItem="qNJ-IS-YA1" secondAttribute="trailingMargin" id="OHR-sd-pgs"/>
+                                                <constraint firstItem="hp9-ob-7un" firstAttribute="top" secondItem="qNJ-IS-YA1" secondAttribute="topMargin" constant="-4" id="fAg-aF-5hk"/>
+                                                <constraint firstItem="lgP-Kb-2Cb" firstAttribute="centerY" secondItem="qNJ-IS-YA1" secondAttribute="centerY" id="hIU-3b-WwE"/>
+                                                <constraint firstItem="hp9-ob-7un" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="lgP-Kb-2Cb" secondAttribute="trailing" constant="8" symbolic="YES" id="soO-QF-cZs"/>
                                             </constraints>
                                         </tableViewCellContentView>
                                     </tableViewCell>
-                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="none" indentationWidth="10" rowHeight="44" id="tme-X6-rXD">
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" id="dxV-qq-am6">
                                         <rect key="frame" x="0.0" y="99.5" width="320" height="44"/>
                                         <autoresizingMask key="autoresizingMask"/>
-                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="tme-X6-rXD" id="G8b-ve-AEj">
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="dxV-qq-am6" id="FJW-PZ-HFR">
                                             <rect key="frame" x="0.0" y="0.0" width="320" height="43.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
-                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Обнулять пори копировании" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tfO-PM-FLC">
-                                                    <rect key="frame" x="16" y="-1" width="230" height="45.5"/>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Обнулять при копировании" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="t4C-eE-jHh">
+                                                    <rect key="frame" x="16" y="-1" width="220" height="45.5"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
                                                 </label>
-                                                <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="TiF-EY-AN7">
-                                                    <rect key="frame" x="255" y="6.5" width="51" height="30.5"/>
+                                                <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="RLy-Xj-gHq">
+                                                    <rect key="frame" x="257" y="6" width="51" height="31.5"/>
                                                 </switch>
                                             </subviews>
                                             <constraints>
-                                                <constraint firstItem="tfO-PM-FLC" firstAttribute="centerY" secondItem="G8b-ve-AEj" secondAttribute="centerY" id="657-CM-SQT"/>
-                                                <constraint firstItem="TiF-EY-AN7" firstAttribute="trailing" secondItem="G8b-ve-AEj" secondAttribute="trailingMargin" id="RCz-r6-WFu"/>
-                                                <constraint firstItem="tfO-PM-FLC" firstAttribute="centerY" secondItem="TiF-EY-AN7" secondAttribute="centerY" id="ZtY-HY-RMZ"/>
-                                                <constraint firstItem="tfO-PM-FLC" firstAttribute="top" secondItem="G8b-ve-AEj" secondAttribute="topMargin" constant="-12" id="cnL-Ko-EUP"/>
-                                                <constraint firstAttribute="bottomMargin" secondItem="TiF-EY-AN7" secondAttribute="bottom" constant="-4" id="dXH-FY-NvC"/>
-                                                <constraint firstItem="TiF-EY-AN7" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="tfO-PM-FLC" secondAttribute="trailing" constant="8" symbolic="YES" id="e2F-Nl-MeB"/>
-                                                <constraint firstItem="tfO-PM-FLC" firstAttribute="leading" secondItem="G8b-ve-AEj" secondAttribute="leadingMargin" id="syD-RN-74K"/>
+                                                <constraint firstItem="RLy-Xj-gHq" firstAttribute="top" secondItem="FJW-PZ-HFR" secondAttribute="topMargin" constant="-5" id="EWZ-RV-czu"/>
+                                                <constraint firstItem="t4C-eE-jHh" firstAttribute="centerY" secondItem="FJW-PZ-HFR" secondAttribute="centerY" id="FAI-tL-psj"/>
+                                                <constraint firstItem="t4C-eE-jHh" firstAttribute="leading" secondItem="FJW-PZ-HFR" secondAttribute="leadingMargin" id="Feh-5v-MZT"/>
+                                                <constraint firstItem="RLy-Xj-gHq" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="t4C-eE-jHh" secondAttribute="trailing" constant="8" symbolic="YES" id="dKr-zS-EuI"/>
+                                                <constraint firstAttribute="trailingMargin" secondItem="RLy-Xj-gHq" secondAttribute="trailing" constant="-2" id="gRR-ke-nvQ"/>
+                                                <constraint firstItem="t4C-eE-jHh" firstAttribute="centerY" secondItem="RLy-Xj-gHq" secondAttribute="centerY" id="uPf-4B-17T"/>
+                                                <constraint firstItem="t4C-eE-jHh" firstAttribute="top" secondItem="FJW-PZ-HFR" secondAttribute="topMargin" constant="-12" id="zbT-77-fAt"/>
                                             </constraints>
                                         </tableViewCellContentView>
                                     </tableViewCell>
@@ -152,8 +153,8 @@
                                 <nil key="highlightedColor"/>
                             </label>
                             <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="GRs-lg-SfL">
-                                <rect key="frame" x="16" y="134" width="288" height="502"/>
-                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <rect key="frame" x="16" y="134" width="288" height="414"/>
+                                <color key="backgroundColor" cocoaTouchSystemColor="groupTableViewBackgroundColor"/>
                                 <string key="text">по факту тут должен был быть графоманский бред типо кто за что, кто по чем зачем почему ааа, но лучше уж тут будет текст одной из песен кровостока....  можно сдохнуть каким то уж слишком по виду вялым
 можно сдохнуть спокойно так и не став бывалым
 можно сдохнуть в гостях запоздало снимая непролеченную пятку
@@ -233,7 +234,7 @@
                                 <nil key="highlightedColor"/>
                             </label>
                         </subviews>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="backgroundColor" cocoaTouchSystemColor="groupTableViewBackgroundColor"/>
                         <constraints>
                             <constraint firstItem="IQh-tq-bK5" firstAttribute="leading" secondItem="HF8-Qj-RQG" secondAttribute="leading" constant="40" id="0it-74-JZL"/>
                             <constraint firstItem="GRs-lg-SfL" firstAttribute="leading" secondItem="K3Z-JW-Spl" secondAttribute="leadingMargin" id="4dI-jY-L46"/>
@@ -421,7 +422,7 @@
                                 <textInputTraits key="textInputTraits"/>
                             </textField>
                         </subviews>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="backgroundColor" cocoaTouchSystemColor="groupTableViewBackgroundColor"/>
                         <constraints>
                             <constraint firstItem="ruF-U0-Ct6" firstAttribute="top" secondItem="sL7-eH-MLR" secondAttribute="bottom" constant="15" id="FC6-Vd-4Rk"/>
                             <constraint firstItem="Kto-Vd-qyx" firstAttribute="top" secondItem="A0P-ge-2XD" secondAttribute="top" constant="48" id="Gcg-OQ-RcP"/>
@@ -546,7 +547,7 @@
                                 </subviews>
                             </stackView>
                         </subviews>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="backgroundColor" cocoaTouchSystemColor="groupTableViewBackgroundColor"/>
                         <constraints>
                             <constraint firstItem="0oN-6d-hrs" firstAttribute="top" secondItem="XwV-CR-JMc" secondAttribute="bottom" constant="39" id="1Tq-pZ-PPn"/>
                             <constraint firstItem="usp-bD-yp3" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="cAE-3X-UXw" secondAttribute="trailing" constant="8" symbolic="YES" id="4EK-IZ-Z9D"/>
@@ -629,7 +630,7 @@
                                 </connections>
                             </button>
                         </subviews>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="backgroundColor" cocoaTouchSystemColor="groupTableViewBackgroundColor"/>
                         <constraints>
                             <constraint firstItem="0LO-UJ-4Xq" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="kLC-FZ-7Dw" secondAttribute="trailing" constant="8" symbolic="YES" id="1jQ-8T-vmq"/>
                             <constraint firstItem="NIQ-x8-UMA" firstAttribute="leading" secondItem="dfK-2g-35j" secondAttribute="leading" constant="35" id="6MC-s7-cqs"/>
@@ -656,16 +657,197 @@
                     </connections>
                 </customObject>
             </objects>
-            <point key="canvasLocation" x="3433" y="112"/>
+            <point key="canvasLocation" x="3482" y="112"/>
         </scene>
         <!--Прямая геодезическая задача-->
         <scene sceneID="PxI-3p-wOr">
             <objects>
-                <viewController title="Прямая геодезическая задача" id="EQT-eN-bxU" customClass="GeoCalcStraight" customModule="GeodesyCalc" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController storyboardIdentifier="GeoCalcMain" title="Прямая геодезическая задача" id="EQT-eN-bxU" customClass="GeoCalcStraight" customModule="GeodesyCalc" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="U0v-AI-cAk">
                         <rect key="frame" x="0.0" y="0.0" width="320" height="568"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ответ: " textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumScaleFactor="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="D5s-NT-Uhp">
+                                <rect key="frame" x="35" y="100" width="86.5" height="32.5"/>
+                                <gestureRecognizers/>
+                                <fontDescription key="fontDescription" type="system" pointSize="27"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="fill" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bKq-oU-mYb">
+                                <rect key="frame" x="178" y="247" width="126" height="33"/>
+                                <fontDescription key="fontDescription" name=".AppleSystemUIFont" family=".AppleSystemUIFont" pointSize="17"/>
+                                <state key="normal" title="Отчистить поля"/>
+                                <connections>
+                                    <action selector="calcClearFields:" destination="NmG-gj-BmM" eventType="touchUpInside" id="Jvf-5b-Yuf"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="fill" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5qo-lW-jQS">
+                                <rect key="frame" x="16" y="247" width="153" height="33"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <state key="normal" title="Скопировать ответ"/>
+                                <connections>
+                                    <action selector="calcCopy:" destination="NmG-gj-BmM" eventType="touchUpInside" id="LGI-If-h6a"/>
+                                </connections>
+                            </button>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacingType="standard" translatesAutoresizingMaskIntoConstraints="NO" id="OEU-Wm-tB4">
+                                <rect key="frame" x="8" y="171" width="304" height="68"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="3" translatesAutoresizingMaskIntoConstraints="NO" id="AYN-eW-DNm">
+                                        <rect key="frame" x="0.0" y="0.0" width="304" height="30"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="ДУ =" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Kn2-3e-ccK">
+                                                <rect key="frame" x="0.0" y="0.0" width="38" height="30"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="00" borderStyle="roundedRect" placeholder="Градусы" clearsOnBeginEditing="YES" minimumFontSize="17" clearButtonMode="whileEditing" translatesAutoresizingMaskIntoConstraints="NO" id="SiC-EX-xaX">
+                                                <rect key="frame" x="41" y="0.0" width="75" height="30"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="75" id="nAf-fe-swQ"/>
+                                                </constraints>
+                                                <nil key="textColor"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <textInputTraits key="textInputTraits" keyboardType="numbersAndPunctuation"/>
+                                                <connections>
+                                                    <action selector="calcFieldsAction:" destination="NmG-gj-BmM" eventType="editingChanged" id="bjW-o2-Ljd"/>
+                                                </connections>
+                                            </textField>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="244" verticalHuggingPriority="251" text="°" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="kke-RT-w92">
+                                                <rect key="frame" x="119" y="0.0" width="10" height="30"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="10" id="MEP-bX-45a"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="00" borderStyle="roundedRect" placeholder="Минуты" clearsOnBeginEditing="YES" minimumFontSize="17" clearButtonMode="whileEditing" translatesAutoresizingMaskIntoConstraints="NO" id="KfA-fP-MKR">
+                                                <rect key="frame" x="132" y="0.0" width="75" height="30"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="75" id="pLt-LE-7uG"/>
+                                                </constraints>
+                                                <nil key="textColor"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <textInputTraits key="textInputTraits" keyboardType="numbersAndPunctuation"/>
+                                                <connections>
+                                                    <action selector="calcFieldsAction:" destination="NmG-gj-BmM" eventType="editingChanged" id="Gia-ln-YvX"/>
+                                                </connections>
+                                            </textField>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="244" verticalHuggingPriority="251" text="′" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="rVl-o2-8Wg">
+                                                <rect key="frame" x="210" y="0.0" width="5" height="30"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="5" id="fle-gE-YtJ"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" horizontalCompressionResistancePriority="749" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="00" borderStyle="roundedRect" placeholder="Секунды" clearsOnBeginEditing="YES" minimumFontSize="17" clearButtonMode="whileEditing" translatesAutoresizingMaskIntoConstraints="NO" id="tPw-VX-dqn">
+                                                <rect key="frame" x="218" y="0.0" width="75" height="30"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="75" id="7fX-Gm-xTx"/>
+                                                </constraints>
+                                                <nil key="textColor"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <textInputTraits key="textInputTraits" keyboardType="numbersAndPunctuation"/>
+                                                <connections>
+                                                    <action selector="calcFieldsAction:" destination="NmG-gj-BmM" eventType="editingChanged" id="GnB-9Z-dCq"/>
+                                                </connections>
+                                            </textField>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="244" verticalHuggingPriority="251" text="″" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="U6c-F8-1Hr">
+                                                <rect key="frame" x="296" y="0.0" width="8" height="30"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="8" id="uR5-Tw-J6r"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="1" translatesAutoresizingMaskIntoConstraints="NO" id="Sym-fv-nS5">
+                                        <rect key="frame" x="0.0" y="38" width="304" height="30"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="X =" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Pe8-FZ-6vh">
+                                                <rect key="frame" x="0.0" y="0.0" width="27" height="30"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="27" id="aeR-Pk-76u"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="00" borderStyle="roundedRect" placeholder="Метры" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="KOE-6E-icT">
+                                                <rect key="frame" x="28" y="0.0" width="75" height="30"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="75" id="5PC-MH-QOu"/>
+                                                </constraints>
+                                                <nil key="textColor"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <textInputTraits key="textInputTraits"/>
+                                            </textField>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Y =" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="FhR-5i-qYw">
+                                                <rect key="frame" x="104" y="0.0" width="26" height="30"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="00" borderStyle="roundedRect" placeholder="Метры" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="2zU-Cj-qza">
+                                                <rect key="frame" x="131" y="0.0" width="75" height="30"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="75" id="z4l-yd-3dL"/>
+                                                </constraints>
+                                                <nil key="textColor"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <textInputTraits key="textInputTraits"/>
+                                            </textField>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="d=" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="WGY-cM-u3i">
+                                                <rect key="frame" x="207" y="0.0" width="21" height="30"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="21" id="UUd-wj-bpk"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="00" borderStyle="roundedRect" placeholder="Метры" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="pR6-U9-lQf">
+                                                <rect key="frame" x="229" y="0.0" width="75" height="30"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="75" id="fdY-1G-21M"/>
+                                                </constraints>
+                                                <nil key="textColor"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <textInputTraits key="textInputTraits"/>
+                                            </textField>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="dxN-Co-BBb">
+                                <rect key="frame" x="91.5" y="518" width="137" height="30"/>
+                                <state key="normal" title="Как это считается?"/>
+                                <connections>
+                                    <segue destination="JKZ-aV-HoL" kind="show" id="Vix-bB-tAQ"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" cocoaTouchSystemColor="groupTableViewBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="bKq-oU-mYb" firstAttribute="trailing" secondItem="U0v-AI-cAk" secondAttribute="trailingMargin" id="7LQ-e5-PsY"/>
+                            <constraint firstItem="5qo-lW-jQS" firstAttribute="leading" secondItem="U0v-AI-cAk" secondAttribute="leadingMargin" id="BAe-YB-Zkr"/>
+                            <constraint firstItem="D5s-NT-Uhp" firstAttribute="top" secondItem="NOF-Bp-Paz" secondAttribute="top" constant="36" id="D3a-kF-XdM"/>
+                            <constraint firstItem="NOF-Bp-Paz" firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="D5s-NT-Uhp" secondAttribute="trailing" symbolic="YES" id="EL4-fG-qwj"/>
+                            <constraint firstItem="dxN-Co-BBb" firstAttribute="centerX" secondItem="U0v-AI-cAk" secondAttribute="centerX" id="Ewh-LZ-OZo"/>
+                            <constraint firstItem="dxN-Co-BBb" firstAttribute="centerX" secondItem="OEU-Wm-tB4" secondAttribute="centerX" id="Mlu-jS-gh8"/>
+                            <constraint firstAttribute="bottom" secondItem="dxN-Co-BBb" secondAttribute="bottom" constant="20" symbolic="YES" id="OVE-Px-bpo"/>
+                            <constraint firstItem="5qo-lW-jQS" firstAttribute="baseline" secondItem="bKq-oU-mYb" secondAttribute="baseline" id="PdC-pI-3jt"/>
+                            <constraint firstItem="5qo-lW-jQS" firstAttribute="top" secondItem="U0v-AI-cAk" secondAttribute="top" constant="247" id="iYn-GQ-5wf"/>
+                            <constraint firstItem="5qo-lW-jQS" firstAttribute="top" secondItem="OEU-Wm-tB4" secondAttribute="bottom" constant="8" symbolic="YES" id="rTU-sd-wvm"/>
+                            <constraint firstItem="bKq-oU-mYb" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="5qo-lW-jQS" secondAttribute="trailing" constant="8" symbolic="YES" id="v1s-oe-1Tw"/>
+                            <constraint firstItem="D5s-NT-Uhp" firstAttribute="leading" secondItem="NOF-Bp-Paz" secondAttribute="leading" constant="35" id="xdZ-1O-puG"/>
+                        </constraints>
                         <viewLayoutGuide key="safeArea" id="NOF-Bp-Paz"/>
                     </view>
                 </viewController>
@@ -676,27 +858,34 @@
                     </connections>
                 </customObject>
             </objects>
-            <point key="canvasLocation" x="1170" y="814"/>
+            <point key="canvasLocation" x="426.08695652173918" y="805.43478260869574"/>
         </scene>
-        <!--Обратная геодезическая задача-->
-        <scene sceneID="IEF-zw-nqH">
+        <!--View Controller-->
+        <scene sceneID="pfd-hV-mdS">
             <objects>
-                <viewController title="Обратная геодезическая задача" id="bSY-57-QQT" customClass="GeoCalcReverse" customModule="GeodesyCalc" customModuleProvider="target" sceneMemberID="viewController">
-                    <view key="view" contentMode="scaleToFill" id="Ubv-XR-G2m">
+                <viewController storyboardIdentifier="GeoCalcExplanation" id="JKZ-aV-HoL" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="MrE-q5-glk">
                         <rect key="frame" x="0.0" y="0.0" width="320" height="568"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
-                        <viewLayoutGuide key="safeArea" id="ySs-WA-EeF"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="screen 2" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="vX3-G7-OUs">
+                                <rect key="frame" x="127" y="273.5" width="66" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" cocoaTouchSystemColor="groupTableViewBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="vX3-G7-OUs" firstAttribute="centerX" secondItem="MrE-q5-glk" secondAttribute="centerX" id="StX-0b-A0a"/>
+                            <constraint firstItem="vX3-G7-OUs" firstAttribute="centerY" secondItem="MrE-q5-glk" secondAttribute="centerY" id="mRd-nU-e7u"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="ULk-Af-rC7"/>
                     </view>
                 </viewController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="0bh-rB-1NM" userLabel="First Responder" sceneMemberID="firstResponder"/>
-                <customObject id="8Pj-Lc-fl4" customClass="KeyboardHideManager" customModule="GeodesyCalc" customModuleProvider="target">
-                    <connections>
-                        <outletCollection property="targets" destination="Ubv-XR-G2m" collectionClass="NSMutableArray" id="9Ug-vC-Noq"/>
-                    </connections>
-                </customObject>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="sbg-x5-Yxo" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1928" y="813"/>
+            <point key="canvasLocation" x="1170" y="808"/>
         </scene>
         <!--Градусы тригонометрия-->
         <scene sceneID="tne-QT-ifu">
@@ -727,7 +916,7 @@
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                 <state key="normal" title="Скопировать ответ"/>
                                 <connections>
-                                    <action selector="calcCopy:" destination="BYZ-38-t0r" eventType="touchUpInside" id="2bh-A8-x0A"/>
+                                    <action selector="calcCopy:" destination="BYZ-38-t0r" eventType="touchUpInside" id="F4K-bj-ham"/>
                                 </connections>
                             </button>
                             <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="8LV-rd-8Ea">
@@ -813,7 +1002,7 @@
                                 </subviews>
                             </stackView>
                         </subviews>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="backgroundColor" cocoaTouchSystemColor="groupTableViewBackgroundColor"/>
                         <gestureRecognizers/>
                         <constraints>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="8BK-8D-tYc" secondAttribute="trailing" constant="47" id="8Zq-XW-poM"/>
@@ -960,7 +1149,7 @@
                                             </subviews>
                                         </tableViewCellContentView>
                                         <connections>
-                                            <segue destination="EQT-eN-bxU" kind="show" id="OKu-Yd-rem"/>
+                                            <segue destination="EQT-eN-bxU" kind="show" id="8TD-gf-dy7"/>
                                         </connections>
                                     </tableViewCell>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" accessoryType="disclosureIndicator" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" textLabel="qj8-wL-G04" style="IBUITableViewCellStyleDefault" id="NZ0-ri-WWg">
@@ -980,7 +1169,7 @@
                                             </subviews>
                                         </tableViewCellContentView>
                                         <connections>
-                                            <segue destination="bSY-57-QQT" kind="show" id="7sd-YM-bWR"/>
+                                            <segue destination="RBe-b2-fFK" kind="show" id="bnF-4w-gEy"/>
                                         </connections>
                                     </tableViewCell>
                                 </cells>
@@ -1018,6 +1207,174 @@
                 <placeholder placeholderIdentifier="IBFirstResponder" id="wXR-eI-omb" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="-332" y="112"/>
+        </scene>
+        <!--Обратная геодезическая задача-->
+        <scene sceneID="otl-T4-u84">
+            <objects>
+                <viewController title="Обратная геодезическая задача" id="RBe-b2-fFK" customClass="GeoCalcStraight" customModule="GeodesyCalc" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="HW6-vs-KLU">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="568"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ответ:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumScaleFactor="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="SQY-74-06W">
+                                <rect key="frame" x="35" y="99" width="80.5" height="32.5"/>
+                                <gestureRecognizers/>
+                                <fontDescription key="fontDescription" type="system" pointSize="27"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="7ZJ-jW-1Id">
+                                <rect key="frame" x="41" y="172.5" width="238.5" height="60"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="13" translatesAutoresizingMaskIntoConstraints="NO" id="TMv-Aq-w75">
+                                        <rect key="frame" x="0.0" y="0.0" width="238.5" height="30"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="243" verticalHuggingPriority="251" text="X1 =" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="JUD-bq-vxJ">
+                                                <rect key="frame" x="0.0" y="0.0" width="34" height="30"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" horizontalCompressionResistancePriority="749" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="00" borderStyle="roundedRect" placeholder="Метры" clearsOnBeginEditing="YES" minimumFontSize="17" clearButtonMode="whileEditing" translatesAutoresizingMaskIntoConstraints="NO" id="nTV-xH-icc">
+                                                <rect key="frame" x="47" y="0.0" width="66" height="30"/>
+                                                <nil key="textColor"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <textInputTraits key="textInputTraits" keyboardType="numbersAndPunctuation"/>
+                                                <connections>
+                                                    <action selector="calcFieldsAction:" destination="Dzf-Pf-4i1" eventType="editingChanged" id="8ig-LY-xqH"/>
+                                                </connections>
+                                            </textField>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="244" verticalHuggingPriority="251" text="Y1 =" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ovF-ae-CEv">
+                                                <rect key="frame" x="126" y="0.0" width="33.5" height="30"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" horizontalCompressionResistancePriority="751" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="00" borderStyle="roundedRect" placeholder="Метры" clearsOnBeginEditing="YES" minimumFontSize="17" clearButtonMode="whileEditing" translatesAutoresizingMaskIntoConstraints="NO" id="3Va-in-dHa">
+                                                <rect key="frame" x="172.5" y="0.0" width="66" height="30"/>
+                                                <nil key="textColor"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <textInputTraits key="textInputTraits" keyboardType="numbersAndPunctuation"/>
+                                                <connections>
+                                                    <action selector="calcFieldsAction:" destination="Dzf-Pf-4i1" eventType="editingChanged" id="fBN-qG-jpd"/>
+                                                </connections>
+                                            </textField>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="11" translatesAutoresizingMaskIntoConstraints="NO" id="jjW-Gq-XjZ">
+                                        <rect key="frame" x="0.0" y="30" width="238.5" height="30"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="244" verticalHuggingPriority="251" text="X2 =" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Vcv-Hr-Iyz">
+                                                <rect key="frame" x="0.0" y="0.0" width="36" height="30"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" horizontalCompressionResistancePriority="749" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="00" borderStyle="roundedRect" placeholder="Метры" clearsOnBeginEditing="YES" minimumFontSize="17" clearButtonMode="whileEditing" translatesAutoresizingMaskIntoConstraints="NO" id="zfm-Kz-eGi">
+                                                <rect key="frame" x="47" y="0.0" width="66" height="30"/>
+                                                <nil key="textColor"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <textInputTraits key="textInputTraits" keyboardType="numbersAndPunctuation"/>
+                                                <connections>
+                                                    <action selector="calcFieldsAction:" destination="Dzf-Pf-4i1" eventType="editingChanged" id="KwW-sS-c5B"/>
+                                                </connections>
+                                            </textField>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="243" verticalHuggingPriority="251" text="Y2 =" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="CE5-dh-bsr">
+                                                <rect key="frame" x="124" y="0.0" width="37.5" height="30"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" horizontalCompressionResistancePriority="749" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="00" borderStyle="roundedRect" placeholder="Метры" clearsOnBeginEditing="YES" minimumFontSize="17" clearButtonMode="whileEditing" translatesAutoresizingMaskIntoConstraints="NO" id="hDe-lm-cAC">
+                                                <rect key="frame" x="172.5" y="0.0" width="66" height="30"/>
+                                                <nil key="textColor"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <textInputTraits key="textInputTraits" keyboardType="numbersAndPunctuation"/>
+                                                <connections>
+                                                    <action selector="calcFieldsAction:" destination="Dzf-Pf-4i1" eventType="editingChanged" id="cyP-zB-H4k"/>
+                                                </connections>
+                                            </textField>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="fill" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="b7v-Wd-eS1">
+                                <rect key="frame" x="16" y="240.5" width="153" height="33"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <state key="normal" title="Скопировать ответ"/>
+                                <connections>
+                                    <action selector="calcCopy:" destination="Dzf-Pf-4i1" eventType="touchUpInside" id="Psk-fG-rkN"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="fill" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="H6c-I4-ajm">
+                                <rect key="frame" x="178" y="240.5" width="126" height="33"/>
+                                <fontDescription key="fontDescription" name=".AppleSystemUIFont" family=".AppleSystemUIFont" pointSize="17"/>
+                                <state key="normal" title="Отчистить поля"/>
+                                <connections>
+                                    <action selector="calcClearFields:" destination="Dzf-Pf-4i1" eventType="touchUpInside" id="nPt-E4-aed"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xRP-2X-Qgy">
+                                <rect key="frame" x="91.5" y="518" width="137" height="30"/>
+                                <state key="normal" title="Как это считается?"/>
+                                <connections>
+                                    <segue destination="54o-Pk-4sN" kind="show" id="GhQ-zQ-dbq"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" cocoaTouchSystemColor="groupTableViewBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="SQY-74-06W" firstAttribute="top" secondItem="zGG-za-ovH" secondAttribute="top" constant="35" id="C6U-pT-XSx"/>
+                            <constraint firstItem="7ZJ-jW-1Id" firstAttribute="centerX" secondItem="HW6-vs-KLU" secondAttribute="centerX" id="KU2-dO-ai4"/>
+                            <constraint firstItem="b7v-Wd-eS1" firstAttribute="leading" secondItem="HW6-vs-KLU" secondAttribute="leadingMargin" id="Sby-cT-6pD"/>
+                            <constraint firstItem="7ZJ-jW-1Id" firstAttribute="top" secondItem="SQY-74-06W" secondAttribute="bottom" constant="41" id="Xr9-do-tMV"/>
+                            <constraint firstAttribute="bottom" secondItem="xRP-2X-Qgy" secondAttribute="bottom" constant="20" symbolic="YES" id="bme-OO-C7f"/>
+                            <constraint firstItem="H6c-I4-ajm" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="b7v-Wd-eS1" secondAttribute="trailing" symbolic="YES" id="bwF-Rp-BLk"/>
+                            <constraint firstItem="zGG-za-ovH" firstAttribute="trailing" secondItem="H6c-I4-ajm" secondAttribute="trailing" constant="16" id="cWI-ZW-pKK"/>
+                            <constraint firstItem="b7v-Wd-eS1" firstAttribute="top" secondItem="7ZJ-jW-1Id" secondAttribute="bottom" constant="8" symbolic="YES" id="cdi-DA-bxQ"/>
+                            <constraint firstItem="H6c-I4-ajm" firstAttribute="top" secondItem="7ZJ-jW-1Id" secondAttribute="bottom" constant="8" symbolic="YES" id="dwr-7d-1Sv"/>
+                            <constraint firstItem="SQY-74-06W" firstAttribute="leading" secondItem="zGG-za-ovH" secondAttribute="leading" constant="35" id="o4N-Se-mkc"/>
+                            <constraint firstItem="zGG-za-ovH" firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="SQY-74-06W" secondAttribute="trailing" symbolic="YES" id="oJB-jT-0Ho"/>
+                            <constraint firstItem="7ZJ-jW-1Id" firstAttribute="centerX" secondItem="xRP-2X-Qgy" secondAttribute="centerX" id="tVh-Vd-2DU"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="zGG-za-ovH"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="47x-ow-FUh" userLabel="First Responder" sceneMemberID="firstResponder"/>
+                <customObject id="Psl-a6-d9n" customClass="KeyboardHideManager" customModule="GeodesyCalc" customModuleProvider="target">
+                    <connections>
+                        <outletCollection property="targets" destination="HW6-vs-KLU" collectionClass="NSMutableArray" id="lT7-KJ-7J4"/>
+                    </connections>
+                </customObject>
+            </objects>
+            <point key="canvasLocation" x="1927.5" y="805.9859154929577"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="Flx-Fd-l30">
+            <objects>
+                <viewController id="54o-Pk-4sN" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="yHZ-BO-Gdw">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="568"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="screen 2" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="qEV-R2-WrE">
+                                <rect key="frame" x="127" y="273.5" width="66" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" cocoaTouchSystemColor="groupTableViewBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="qEV-R2-WrE" firstAttribute="centerX" secondItem="yHZ-BO-Gdw" secondAttribute="centerX" id="Kun-t1-CrZ"/>
+                            <constraint firstItem="qEV-R2-WrE" firstAttribute="centerY" secondItem="yHZ-BO-Gdw" secondAttribute="centerY" id="Sa9-sF-zTN"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="Xkg-h6-geB"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="drj-hw-bP0" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2693" y="807"/>
         </scene>
     </scenes>
     <resources>

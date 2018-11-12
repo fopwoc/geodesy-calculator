@@ -32,7 +32,7 @@ class GeoCalcBasic3: UIViewController, UITextFieldDelegate {
         calcFieldSec.delegate = self
         
         if !(calcFieldDeg.text?.isEmpty ?? true) {if Int(calcFieldDeg.text!)! >= 360 {calcFieldDeg.text = ""}}
-        if !(calcFieldMin.text?.isEmpty ?? true) {if Int(calcFieldMin.text!)! >= 60 {calcFieldMin.text = ""}}
+        if !(calcFieldMin.text?.isEmpty ?? true) {if	 Int(calcFieldMin.text!)! >= 60 {calcFieldMin.text = ""}}
         if !(calcFieldSec.text?.isEmpty ?? true) {if Int(calcFieldSec.text!)! >= 60 {calcFieldSec.text = ""}}
         
         if !(calcFieldDeg.text?.isEmpty ?? true || calcFieldMin.text?.isEmpty ?? true || calcFieldSec.text?.isEmpty ?? true) {

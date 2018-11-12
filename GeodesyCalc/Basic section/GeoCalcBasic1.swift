@@ -42,7 +42,7 @@ class GeoCalcBasic1: UIViewController, UITextFieldDelegate {
         }
     }
 
-    @IBAction func calcCopy(_ sender: UIButton) {
+    @IBAction func calcCopy(_ sender: Any) {
             UIPasteboard.general.string = String((calcAnswer.text?.dropFirst(7))!)
             let alertController = UIAlertController(title: nil, message:
                 "Скопировано!", preferredStyle: UIAlertController.Style.alert)
